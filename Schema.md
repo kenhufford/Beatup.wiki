@@ -22,17 +22,17 @@ Groups
 | description | text | not null, indexed, min length: 50|
 | lat | float | not null, indexed |
 | long | float | not null, indexed |
-| category_id | integer | not null, foreign key, indexed |
 | image_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* category_id references Categories
 
 Categories
 
 | column name| data type| details|
 | ---------- |----------| -------|
 | id | integer | not null, primary key |
+| group_id | integer | foreign_key |
+| event_id | integer | foreign_key |
 | type | string | not null, indexed, unique|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -75,7 +75,6 @@ Events
 | address | string | not null |
 | lat | float | not null |
 | long | float | not null |
-| category_id | integer | foreign key, indexed |
 | image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
