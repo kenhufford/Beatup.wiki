@@ -73,10 +73,10 @@ Events
 | start_time | datetime | not null |
 | end_time | datetime | not null |
 | address | string | not null |
-| lat | float | not null, indexed |
-| long | float | not null, indexed |
-| category_id | integer | not null, foreign key, indexed |
-| image_url | string | not null |
+| lat | float | not null |
+| long | float | not null |
+| category_id | integer | foreign key, indexed |
+| image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * group_id is a foreign key for Groups
