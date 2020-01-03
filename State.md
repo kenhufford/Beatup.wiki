@@ -3,18 +3,13 @@
               users: {
                         1: {
                               id: 1,
-                              name: "Ken",
-                              email: "ken55@gmail.com",
-                              long: 38.555555,   
-                              lat: 38.555555,              
-
+                              username: "ken55",
+                              email: "ken55@gmail.com"
                            },
                         2: {
                               id: 2,
-                              name: "Jen",
+                              username: "jen55",
                               email: "jen55@gmail.com"
-                              long: 38.555555,       
-                              lat: 38.555555,       
                             }
                       },
               cities: {
@@ -148,7 +143,6 @@
                            }
                       },   
             },
-
   ui: {
           loading: {
                 indexLoading: false, 
@@ -164,7 +158,7 @@
   session: { 
              current_user: {
                              id: 1,
-                             username: "ken",
+                             name: "Ken",
                              email: "ken55@gmail.com"                  
                            }
             }
