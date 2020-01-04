@@ -20,9 +20,10 @@ Groups
 | id | integer | not null, primary key |
 | name | string | not null, indexed, unique |
 | description | text | not null, indexed, min length: 50|
-| lat | float | not null, indexed |
-| long | float | not null, indexed |
-| image_url | string | not null |
+| category_id | integer | not null, indexed, foreign key|
+| lat | float | |
+| long | float | |
+| image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -66,6 +67,7 @@ Events
 | ---------- |----------| -------|
 | id | integer | not null, primary key|
 | group_id | integer | not null, indexed, foreign key|
+| category_id | integer | not null, indexed, foreign key|
 | title | string | not null, indexed, unique |
 | description | text | not null, indexed, min length: 50 |
 | max_attendance | integer | |
