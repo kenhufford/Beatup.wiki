@@ -20,14 +20,13 @@ Groups
 | id | integer | not null, primary key |
 | name | string | not null, indexed, unique |
 | description | text | not null, indexed, min length: 50|
-| category_id | integer | not null, indexed, foreign key|
 | lat | float | |
 | long | float | |
 | image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-Categories
+Categories (event-group-category joins table)
 
 | column name| data type| details|
 | ---------- |----------| -------|
@@ -67,7 +66,6 @@ Events
 | ---------- |----------| -------|
 | id | integer | not null, primary key|
 | group_id | integer | not null, indexed, foreign key|
-| category_id | integer | not null, indexed, foreign key|
 | title | string | not null, indexed, unique |
 | description | text | not null, indexed, min length: 50 |
 | max_attendance | integer | |
@@ -81,7 +79,6 @@ Events
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * group_id is a foreign key for Groups
-* category_id references Categories
 
 
 
