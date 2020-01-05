@@ -11,7 +11,7 @@ Users
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+* Associations: has_many :memberships, :rsvps
 
 Groups
 
@@ -25,6 +25,7 @@ Groups
 | image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* Associations: has_many :memberships
 
 Categories (event-group-category joins table)
 
@@ -36,6 +37,7 @@ Categories (event-group-category joins table)
 | type | string | not null, indexed, unique|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+belongs_to: :group, :event
 
 Memberships (groups/users joins)
 
@@ -47,8 +49,7 @@ Memberships (groups/users joins)
 | member_type_id | integer | indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* Group and Users have many to many association through this table
-* member_type_id is a foreign key for Member Types which will include organizers, admins, etc
+* Associations: belongs_to :group, 👤 
 
 Member Types
 
@@ -59,6 +60,7 @@ Member Types
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * Organizer, admin, normal member
+
 
 Events
 
@@ -78,8 +80,7 @@ Events
 | image_url | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* group_id is a foreign key for Groups
-
+* Associations: has_many :rsvps, belongs_to :group
 
 
 Recurring Events Type
@@ -102,6 +103,5 @@ RSVPs (event/users joins table)
 | is_attendee | boolean | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* Event and Users have many to many association through this table
-* user_id is a foreign key for user
+* Associations: belongs_to :event, :user
 * event_id is a foreign key for event
