@@ -46,21 +46,10 @@ Memberships (groups/users joins)
 | id | integer | not null, primary key |
 | group_id | integer | not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
-| member_type_id | integer | indexed, foreign key |
+| member_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * Associations: belongs_to :group, 👤 
-
-Member Types
-
-| column name| data type| details|
-| ---------- |----------| -------|
-| id | integer | primary key, not null |
-| title | string | not null, unique|
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-* Organizer, admin, normal member
-
 
 Events
 
