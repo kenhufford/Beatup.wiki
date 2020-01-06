@@ -1,7 +1,11 @@
 { 
-  entities : {
+  entities : 
+{
+
               users: {
+
                         1: {
+
                               id: 1,
                               username: "ken55",
                               email: "ken55@gmail.com"
@@ -144,18 +148,24 @@
                       },   
             },
   ui: {
+
           loading: {
+
                 indexLoading: false, 
                 detailLoading: false
                    },
           modal: "user"
       },
+
   errors: {
+
            events:[],
            group:[],
            session:[]
           },
+
   session: { 
+
              current_user: {
                              id: 1,
                              name: "Ken",
