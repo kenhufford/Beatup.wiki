@@ -1,5 +1,8 @@
 users
-* POST /api/users (signup)
+* POST /api/users
+* GET /api/users
+* GET /api/users/:userId
+
 
 session
 * POST /api/session (login)
