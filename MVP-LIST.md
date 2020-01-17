@@ -12,10 +12,10 @@
   * Organizers can create events
   * Organizers and event hosts can update events
 5. Calendar (1/13/2020 2 days)
-  * Group show page shows past and upcoming group events
-6. Search by location (name, description) (1/15/2020 1 days)
-  * Users can search by location or name for groups
-  * Users can search by location or name for events
+  * Group show page shows upcoming group events
+6. Search (1/15/2020 1 days)
+  * Users can search by name for groups and events
+  * Users can filter by group name or locations via links in group/event show pages
 7. Categories (1/16/2020 1 days)
   * Users can search by categories for events or groups
 8. Production Readme (1/17/2020 0.5 days)
